@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root_group>
+	<group display_name="All Contacts" />
+	<group display_name="Blacklist" />
+	<group display_name="1.GROUND FLOOR" ring="" />
+	<group display_name="10.BLK A LVL3" ring="" />
+	<group display_name="11.BLK B LVL 1" ring="" />
+	<group display_name="2.BLK A LVL 1" ring="" />
+	<group display_name="3.BLK A LVL 2" ring="" />
+	<group display_name="4.BLK A LVL 4" ring="" />
+	<group display_name="6.BLK B LVL 2" ring="" />
+	<group display_name="6.BLK B LVL 3" ring="" />
+	<group display_name="8.SKYBRIDGE LVL 1" ring="" />
+	<group display_name="9.BLK B GROUND FLOR" ring="" />
+</root_group>
+<root_contact>
+	<contact display_name="6 BEDDED CTR" office_number="1018" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="2.BLK A LVL 1" />
+	<contact display_name="ANGIE" office_number="1035" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="CEO - DATIN" office_number="1025" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="4.BLK A LVL 4" />
+	<contact display_name="CSSD" office_number="1057" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="3.BLK A LVL 2" />
+	<contact display_name="DELIVERY SUITE" office_number="1021" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="3.BLK A LVL 2" />
+	<contact display_name="DR AZILA" office_number="1028" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="DR AZILAH" office_number="1049" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="DR CHUA" office_number="1050" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="DR CHUNG YAW YEE" office_number="1048" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="DR DEENISH" office_number="1054" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="DR ERIC MARCEL" office_number="1015" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="DR MOHD FAUZI" office_number="1051" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="ED FRONDESK" office_number="1014" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="ED NURSE CTR" office_number="1012" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="ELLA" office_number="1041" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="ENDOSCOPY" office_number="1023" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="3.BLK A LVL 2" />
+	<contact display_name="FACILITY SUPPORT" office_number="1034" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="HDU NURSE CTR" office_number="1037" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="8.SKYBRIDGE LVL 1" />
+	<contact display_name="HR/PAYROLL" office_number="1032" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="ICU CTR" office_number="1020" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="3.BLK A LVL 2" />
+	<contact display_name="INT MED DR. LEE" office_number="1010" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="IT UNIT" office_number="1009" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="MAIN CTR" office_number="1002" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="MARKETING" office_number="1056" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="MASNNY" office_number="1027" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="MATERNITY CTR" office_number="1016" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="2.BLK A LVL 1" />
+	<contact display_name="MATRON OFC" office_number="1039" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="MDM YONG" office_number="1029" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="MEDICAL RECORD" office_number="1046" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 3" />
+	<contact display_name="MR KEN KOUR" office_number="1026" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="NADIA" office_number="1030" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="NIP" office_number="1033" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+	<contact display_name="NURSERY CTR" office_number="1017" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="2.BLK A LVL 1" />
+	<contact display_name="O&amp;G NURSE CTR" office_number="1055" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD BILLING" office_number="1043" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD CONSULT 6" office_number="1052" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD CONSULT 7" office_number="1053" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD FRONTDESK" office_number="1024" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD PHARMACY" office_number="1042" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OPD UNIT" office_number="1040" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="ORTHO CTR" office_number="1044" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="OT CTR" office_number="1022" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="3.BLK A LVL 2" />
+	<contact display_name="PAEDS NURSE CTR" office_number="1006" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="PANEL" office_number="1001" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="PHARMACY CTR" office_number="1003" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="PHARMACY OFC" office_number="1008" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="PHARMACY STOR" office_number="1004" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="PHYSICIAN NURSE CTR" office_number="1005" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="PHYSIOTHERAPY" office_number="1036" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="9.BLK B GROUND FLOR" />
+	<contact display_name="RADIOLOGY CTR" office_number="1013" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="REHAB CTR" office_number="1007" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="11.BLK B LVL 1" />
+	<contact display_name="SURGICAL CTR" office_number="1045" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="TREADMILL ROOM" office_number="1047" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="6.BLK B LVL 2" />
+	<contact display_name="TRIAGE COUNTER" office_number="1038" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="1.GROUND FLOOR" />
+	<contact display_name="WARD MAIN CTR" office_number="1019" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="2.BLK A LVL 1" />
+	<contact display_name="YANI" office_number="1031" mobile_number="" other_number="" line="0" ring="Auto" default_photo="" selected_photo="0" group_id_name="10.BLK A LVL3" />
+</root_contact>
